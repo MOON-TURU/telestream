@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeleStream - Streaming Video dari Telegram</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📹 TeleStream</h1>
+            <p>Streaming video langsung dari Telegram Bot</p>
+        </div>
+
+        <div class="content">
+            <div class="video-selector">
+                <label for="videoSelect">Pilih video dari daftar:</label>
+                <select id="videoSelect" disabled>
+                    <option>📡 Memuat daftar video...</option>
+                </select>
+                <div id="errorMessage" class="error" style="display: none;"></div>
+            </div>
+
+            <div id="videoContainer" class="video-container" style="display: none;">
+                <video id="player" controls>
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>🔒 Video di-stream via server - Token bot tetap aman</p>
+        </div>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+
+</html>
